@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 
 /// Speelgoed-stijl: dikke inktranden, harde slagschaduwen zonder vervaging,
 /// verzadigde kleuren. Alles moet eruitzien alsof je het kan indrukken.
@@ -49,6 +50,28 @@ enum AppTheme {
     /// krijgen. Mint zelf is als tekstkleur te licht op wit; de kaarten zijn
     /// in elk thema licht, dus één vaste donkere tint leest overal.
     static let gain = Color(red: 0.05, green: 0.52, blue: 0.31)
+
+    /// De rand en de dikte van een vlak: dezelfde kleur, een stuk donkerder.
+    /// Zo ogen knoppen en tegels als snoepjes in plaats van als stickers met
+    /// een zwarte inktlijn. Witte en grijze vlakken krijgen een zacht grijs.
+    static func edge(_ fill: Color) -> Color {
+        var h: CGFloat = 0, s: CGFloat = 0, b: CGFloat = 0, a: CGFloat = 0
+        guard UIColor(fill).getHue(&h, saturation: &s, brightness: &b, alpha: &a) else {
+            return Color(white: 0.85)
+        }
+        if s < 0.18 {
+            return Color(hue: h, saturation: s, brightness: b * 0.87, opacity: a)
+        }
+        return Color(hue: h, saturation: min(1, s * 1.08), brightness: b * 0.80, opacity: a)
+    }
+
+    /// Zachte omtreklijn voor kaarten, pillen en lege vakjes.
+    @MainActor static var line: Color { edge(palette.card) }
+
+    /// Okki is in elk thema hetzelfde roze octopusje: de kinderen moeten
+    /// hem herkennen, wat de achtergrond ook is.
+    static let mascot = Color(red: 1.00, green: 0.48, blue: 0.61)
+    static let mascotShade = Color(red: 0.88, green: 0.32, blue: 0.47)
 
     /// Alle tekst in de app komt hier langs; de maat komt uit `AppMetrics`,
     /// zodat een iPad grotere letters krijgt zonder aparte fontconstanten.

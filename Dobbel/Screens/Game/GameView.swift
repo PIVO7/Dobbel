@@ -319,7 +319,6 @@ struct GameView: View {
             case .hold:
                 CoachBubbleView(
                     text: String(localized: "Tik op een steen om hem vast te houden. Met het handje gooit hij niet mee."),
-                    icon: "hand.raised.fill",
                     onDismiss: hideCoachBubble
                 )
                 .padding(.top, m.tapTarget + m.gutter * 4)
@@ -328,7 +327,6 @@ struct GameView: View {
                 Spacer(minLength: 0)
                 CoachBubbleView(
                     text: String(localized: "Kies een vakje op het scoreblad voor je punten. Elk vakje kan maar één keer."),
-                    icon: "checkmark.circle.fill",
                     onDismiss: hideCoachBubble
                 )
                 Spacer(minLength: 0)
@@ -336,7 +334,6 @@ struct GameView: View {
                 Spacer(minLength: 0)
                 CoachBubbleView(
                     text: String(localized: "Tik op Gooien om te dobbelen!"),
-                    icon: "hand.tap.fill",
                     onDismiss: hideCoachBubble
                 )
                 .padding(.bottom, m.heroButton.height + m.gutter * 2)

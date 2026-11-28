@@ -9,7 +9,8 @@ struct ToyButtonStyle: ButtonStyle {
     var radius: CGFloat = 18
     var depth: CGFloat = 6
     var border: CGFloat = 3
-    var borderColor: Color = AppTheme.ink
+    /// `nil`: een donkerdere tint van de vulling.
+    var borderColor: Color? = nil
     /// Laat de knop ingedrukt tonen los van de echte aanraking. Voor knoppen
     /// die na een tik meteen van staat wisselen (zoals de gooiknop) en de
     /// klik anders visueel verliezen.

@@ -278,7 +278,7 @@ struct ScorecardView: View {
             Circle()
                 .fill(earned ? AppTheme.mint : (missed ? AppTheme.tintCoral : AppTheme.sunk))
             Circle()
-                .strokeBorder(AppTheme.ink, lineWidth: m.thinBorder)
+                .strokeBorder(AppTheme.line, lineWidth: m.thinBorder)
 
             if earned {
                 if count > 1 {

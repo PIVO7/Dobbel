@@ -26,9 +26,9 @@ struct DieView: View {
             cube(angle: angle(at: context.date))
         }
         .background(
-            // De slagschaduw is de grond en rolt dus niet mee.
+            // De dikte is de grond en rolt dus niet mee.
             RoundedRectangle(cornerRadius: m.dieCorner, style: .continuous)
-                .fill(AppTheme.ink)
+                .fill(die.isHeld ? AppTheme.edge(AppTheme.sky) : AppTheme.line)
                 .offset(y: die.isHeld ? 2 : m.depth)
         )
         .offset(y: die.isHeld ? m.depth - 2 : 0)
@@ -38,10 +38,10 @@ struct DieView: View {
             if die.isHeld {
                 Image(systemName: "hand.raised.fill")
                     .font(.system(size: m.dieSize * 0.18, weight: .black))
-                    .foregroundStyle(AppTheme.ink)
+                    .foregroundStyle(.white)
                     .padding(m.dieSize * 0.07)
-                    .background(Circle().fill(AppTheme.amber))
-                    .overlay { Circle().strokeBorder(AppTheme.ink, lineWidth: m.thinBorder) }
+                    .background(Circle().fill(AppTheme.sky))
+                    .overlay { Circle().strokeBorder(AppTheme.edge(AppTheme.sky), lineWidth: m.thinBorder) }
                     .offset(x: m.dieSize * 0.06, y: -m.dieSize * 0.06)
                     .transition(.scale.combined(with: .opacity))
                     .accessibilityHidden(true)
@@ -126,11 +126,13 @@ struct DieView: View {
             .frame(width: m.dieSize, height: m.dieSize)
             .background(
                 RoundedRectangle(cornerRadius: m.dieCorner, style: .continuous)
-                    .fill(die.isHeld ? AppTheme.amber : AppTheme.card)
+                    .fill(die.isHeld ? AppTheme.tintSky : AppTheme.card)
             )
             .overlay {
+                // Vastgehouden stenen krijgen een blauwe rand, zoals een
+                // gekozen antwoord: in één oogopslag zie je wat meegaat.
                 RoundedRectangle(cornerRadius: m.dieCorner, style: .continuous)
-                    .strokeBorder(AppTheme.ink, lineWidth: m.border)
+                    .strokeBorder(die.isHeld ? AppTheme.sky : AppTheme.line, lineWidth: m.border)
             }
     }
 }
