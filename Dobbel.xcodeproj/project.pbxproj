@@ -40,6 +40,7 @@
 		5AC1FE19172E42F3705C4BC5 /* GameResultOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2089C0B867956C5CD1157B25 /* GameResultOverlay.swift */; };
 		5B2257F14A623DA3F6BFFCB0 /* GameSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCA262A58708B045C0D3CE7D /* GameSnapshot.swift */; };
 		5E0D9308DB1B87A6E1B64B77 /* DieView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C7CE29C080518BF0AAB06C3 /* DieView.swift */; };
+		A0C1E2F3A4B5C6D7E8F90A01 /* OkkiView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0C1E2F3A4B5C6D7E8F90A02 /* OkkiView.swift */; };
 		5E8B48DBD5C76C17923CA309 /* PassDeviceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28D5AD65F0631D89070200A4 /* PassDeviceView.swift */; };
 		5F2823DD0E92C24896E129C2 /* RoundStripView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B161FB2E1EA6D70AF3D576C /* RoundStripView.swift */; };
 		60911091725D7F71FFE88A2F /* ActiveGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E818F9037618DF377959570 /* ActiveGame.swift */; };
@@ -171,6 +172,7 @@
 		7A29436BD19AD9804A772587 /* RulesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RulesView.swift; sourceTree = "<group>"; };
 		7AE93370419DACA80B407B80 /* GameCoverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameCoverView.swift; sourceTree = "<group>"; };
 		7C7CE29C080518BF0AAB06C3 /* DieView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DieView.swift; sourceTree = "<group>"; };
+		A0C1E2F3A4B5C6D7E8F90A02 /* OkkiView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OkkiView.swift; sourceTree = "<group>"; };
 		7CE51F3BBF7CB30781C204C8 /* SoundPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundPlayer.swift; sourceTree = "<group>"; };
 		821C366A78F1616CDEBF46C5 /* rol.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = rol.wav; sourceTree = "<group>"; };
 		836B53A45765FA91E1FE218A /* ding.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = ding.wav; sourceTree = "<group>"; };
@@ -401,6 +403,7 @@
 				46ED1578E69240D91402F7BA /* DiceTrayView.swift */,
 				F4E4329E23FCB7CA3C646DE6 /* DiePips.swift */,
 				7C7CE29C080518BF0AAB06C3 /* DieView.swift */,
+				A0C1E2F3A4B5C6D7E8F90A02 /* OkkiView.swift */,
 				BA087AD4156DF5828C988298 /* PlayerHeaderView.swift */,
 				BFA576E1403CCA19E282FC00 /* ScorecardView.swift */,
 				DC72CC84A33E80E08A2DB4CE /* ScoreCellView.swift */,
@@ -632,6 +635,7 @@
 				229EEB2AC2335EBA5B90CA5E /* Die.swift in Sources */,
 				163686B2628C2B65B4FADBD9 /* DiePips.swift in Sources */,
 				5E0D9308DB1B87A6E1B64B77 /* DieView.swift in Sources */,
+				A0C1E2F3A4B5C6D7E8F90A01 /* OkkiView.swift in Sources */,
 				6A6654F7C2E4A0A5D4C5D8CF /* DobbelApp.swift in Sources */,
 				BC90CC80729FF657C149F1FB /* DobbelScorer.swift in Sources */,
 				3E62F9A06386A0BFBCB78536 /* EntitlementStore.swift in Sources */,

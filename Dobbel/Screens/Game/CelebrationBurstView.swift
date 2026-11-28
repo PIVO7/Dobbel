@@ -14,13 +14,16 @@ struct CelebrationBurstView: View {
             ConfettiView()
                 .ignoresSafeArea()
 
-            Text(title)
-                .font(AppTheme.rounded(m.displaySize * 1.4))
-                .foregroundStyle(AppTheme.ink)
-                .padding(.horizontal, m.gutter * 2)
-                .padding(.vertical, m.gutter * 1.3)
-                .toyBlock(fill: tint, radius: m.cardCorner, depth: m.heroDepth, border: m.border)
-                .scaleEffect(reduceMotion ? 1 : 1.05)
+            VStack(spacing: -m.gutter * 0.5) {
+                OkkiView(mood: .cheer, size: m.displaySize * 4)
+                Text(title)
+                    .font(AppTheme.rounded(m.displaySize * 1.4))
+                    .foregroundStyle(AppTheme.ink)
+                    .padding(.horizontal, m.gutter * 2)
+                    .padding(.vertical, m.gutter * 1.3)
+                    .toyBlock(fill: tint, radius: m.cardCorner, depth: m.heroDepth, border: m.border)
+            }
+            .scaleEffect(reduceMotion ? 1 : 1.05)
         }
         .transition(reduceMotion ? .opacity : .opacity.combined(with: .scale(scale: 0.9)))
         .allowsHitTesting(false)

@@ -80,7 +80,7 @@ struct ClothBandView<Content: View>: View {
             .background {
                 ZStack {
                     shape.fill(AppTheme.tintAmber)
-                    shape.stroke(AppTheme.ink, style: StrokeStyle(lineWidth: lineWidth, lineJoin: .round))
+                    shape.stroke(AppTheme.line, style: StrokeStyle(lineWidth: lineWidth, lineJoin: .round))
                 }
                 .padding(.horizontal, -lineWidth)
             }
@@ -101,7 +101,7 @@ struct TableclothView: View {
         let shape = ScallopBandShape(height: scallopHeight, scallopedBottom: false)
         ZStack {
             shape.fill(AppTheme.tintAmber)
-            shape.stroke(AppTheme.ink, style: StrokeStyle(lineWidth: lineWidth, lineJoin: .round))
+            shape.stroke(AppTheme.line, style: StrokeStyle(lineWidth: lineWidth, lineJoin: .round))
         }
         .padding(.horizontal, -lineWidth)
         .padding(.bottom, -lineWidth)
@@ -142,11 +142,11 @@ struct TableclothView: View {
             )
             .overlay {
                 RoundedRectangle(cornerRadius: size * 0.26, style: .continuous)
-                    .strokeBorder(AppTheme.ink, lineWidth: lineWidth * 0.8)
+                    .strokeBorder(AppTheme.line, lineWidth: lineWidth * 0.8)
             }
             .background(
                 RoundedRectangle(cornerRadius: size * 0.26, style: .continuous)
-                    .fill(AppTheme.ink)
+                    .fill(AppTheme.edge(fill))
                     .offset(y: 2.5)
             )
             .rotationEffect(.degrees(tilt))
